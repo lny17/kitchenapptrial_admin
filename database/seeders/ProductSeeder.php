@@ -1,0 +1,285 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use App\Models\Product;
+use App\Models\Category;
+
+class ProductSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $categories = Category::all()->keyBy('slug');
+
+        $products = [
+            [
+                'slug' => 'cold-press-juicer-pro',
+                'name' => 'Cold Press Juicer Pro',
+                'description' => 'Slow masticating juicer for maximum nutrient extraction. Quiet operation and easy to clean. Perfect for fruits, vegetables, and leafy greens.',
+                'price' => 14784.53,
+                'main_image' => '/Cold Press Juicer Pro.jpg',
+                'category_slug' => 'juicers',
+                'stock' => 22,
+                'rating' => 4.5,
+                'reviews_count' => 128,
+                'sku' => 'JUICER-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "Slow Masticating",
+                    "Quiet Operation",
+                    "Easy to clean",
+                    "Wide Feed Chute",
+                ],
+            ],
+            [
+                'slug' => 'compact-hand-blender',
+                'name' => 'Compact Hand Blender Set',
+                'description' => 'Immersion hand blender with variable speed control. Includes whisk attachment and chopper bowl. Perfect for soups, sauces, and baby food.',
+                'price' => 3547.84,
+                'main_image' => '/Compact Hand Blender Set.jpg',
+                'category_slug' => 'blenders',
+                'stock' => 76,
+                'rating' => 4.8,
+                'reviews_count' => 95,
+                'sku' => 'BLENDER-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "Variable Speed",
+                    "Whisk Attachment",
+                    "Chopper Bowl",
+                    "Ergonomic Design",
+                ],
+            ],
+            [
+                'slug' => 'digital-air-fryer-xxl',
+                'name' => 'Digital Air Fryer XXL',
+                'description' => 'Large capacity air fryer with digital touchscreen. Cook healthier meals with 85% less fat. 8 preset cooking programs and adjustable temperature.',
+                'price' => 9461.89,
+                'main_image' => '/Digital Air Fryer XXL.jpg',
+                'category_slug' => 'air-fryers',
+                'stock' => 15,
+                'rating' => 4.2,
+                'reviews_count' => 67,
+                'sku' => 'AIRFRY-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "6L Capacity",
+                    "Digital Touchscreen",
+                    "8 Preset Programs",
+                    "Dishwasher Safe"
+                ],
+            ],
+            [
+                'slug' => 'electric-kettle-quick-boil',
+                'name' => 'Electric Kettle Quick Boil',
+                'description' => 'Fast-boiling electric kettle with 1.7L capacity. Automatic shut-off and boil-dry protection. Elegant brushed stainless steel finish.',
+                'price' => 2956.43,
+                'main_image' => '/Electric Kettle Quick Boil.jpg',
+                'category_slug' => 'kettles',
+                'stock' => 89,
+                'rating' => 4.9,
+                'reviews_count' => 203,
+                'sku' => 'KETTLE-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "Fast Boil",
+                    "1.7L Capacity",
+                    "Automatic Shut-off",
+                    "Boil-Dry Protection"
+                ],
+            ],
+            [
+                'slug' => 'espresso-machine-professional',
+                'name' => 'Espresso Machine Professional',
+                'description' => 'Semi-automatic espresso machine with 15-bar pump. Create café-quality espresso, cappuccino, and latte at home. Milk frother included.',
+                'price' => 23655.60,
+                'main_image' => '/Espresso Machine Professional.jpg',
+                'category_slug' => 'coffee-makers',
+                'stock' => 18,
+                'rating' => 4.7,
+                'reviews_count' => 156,
+                'sku' => 'COFFEE-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "15-Bar Pump",
+                    "Milk Frother",
+                    "Removable Water Tank",
+                    "Dual Heating System",
+                ],
+            ],
+            [
+                'slug' => 'microwave-oven-900w',
+                'name' => 'Microwave Oven 900W',
+                'description' => 'Countertop microwave with 900W power and 0.9 cu ft capacity. 10 power levels and 6 quick-cook presets. LED display and child lock.',
+                'price' => 7687.67,
+                'main_image' => '/Microwave Oven 900W.jpg',
+                'category_slug' => 'microwaves',
+                'stock' => 3,
+                'rating' => 4.6,
+                'reviews_count' => 89,
+                'sku' => 'MICRO-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "900W Power",
+                    "0.9 Cu Ft Capacity",
+                    "10 Power Levels",
+                    "Child Lock",
+                ],
+            ],
+            [
+                'slug' => 'multi-function-food-processor',
+                'name' => 'Multi-Function Food Processor',
+                'description' => 'Versatile food processor with 12-cup capacity. Slice, dice, chop, and puree with multiple blades and discs. Powerful 720W motor.',
+                'price' => 11236.10,
+                'main_image' => '/Multi-Function Food Processor.jpg',
+                'category_slug' => 'food-processors',
+                'stock' => 41,
+                'rating' => 4.8,
+                'reviews_count' => 45,
+                'sku' => 'PROCESSOR-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "720W Motor",
+                    "12-Cup Capacity",
+                    "Multiple Blades",
+                    "Large Feed Tube",
+                ],
+            ],
+            [
+                'slug' => 'professional-blender-pro-3000',
+                'name' => 'Professional Blender Pro 3000',
+                'description' => 'Immersion hand blender with variable speed control. Includes whisk attachment and chopper bowl. Perfect for soups, sauces, and baby food.',
+                'price' => 2190.00,
+                'main_image' => '/Professional Blender Pro 3000.jpg',
+                'category_slug' => 'blenders',
+                'stock' => 45,
+                'rating' => 4.8,
+                'reviews_count' => 112,
+                'sku' => 'BLENDER-002',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "1500W Motor",
+                    "10 Speed Settings",
+                    "2L Glass Jar",
+                    "Pulse Function",
+                ],
+            ],
+            [
+                'slug' => 'smart-coffee-maker-deluxe',
+                'name' => 'Smart Coffee Maker Deluxe',
+                'description' => 'Programmable coffee maker with built-in grinder. Brew perfect coffee every time with customizable strength settings and auto-start timer.',
+                'price' => 11827.51,
+                'main_image' => '/Smart Coffee Maker Deluxe.jpg',
+                'category_slug' => 'coffee-makers',
+                'stock' => 32,
+                'rating' => 4.7,
+                'reviews_count' => 78,
+                'sku' => 'COFFEE-002',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "Built-in Grinder",
+                    " Programmable Timer",
+                    "12-Cup Capacity",
+                    "Auto Shut-off",
+                ],
+            ],
+            [
+                'slug' => 'smart-rice-cooker-10-cup',
+                'name' => 'Smart Rice Cooker 10-Cup',
+                'description' => 'Multi-functional rice cooker with fuzzy logic technology. Cook perfect rice every time. Includes steamer basket and slow cook function.',
+                'price' => 7096.27,
+                'main_image' => '/Smart Rice Cooker 10-Cup.jpg',
+                'category_slug' => 'rice-cookers',
+                'stock' => 54,
+                'rating' => 4.4,
+                'reviews_count' => 56,
+                'sku' => 'RICE-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "10-Cup Capacity",
+                    "Fuzzy Logic",
+                    "Steamer Basket",
+                    "Keep Warm Function",
+                ],
+            ],
+            [
+                'slug' => 'stainless-steel-4-slice-toaster',
+                'name' => 'Stainless Steel 4-Slice Toaster',
+                'description' => 'Modern 4-slice toaster with extra-wide slots. Features 6 browning settings, bagel and defrost functions. Sleek stainless steel design.',
+                'price' => 4730.65,
+                'main_image' => '/stainless steel toaster 4-slice.jpg',
+                'category_slug' => 'toasters',
+                'stock' => 67,
+                'rating' => 4.9,
+                'reviews_count' => 94,
+                'sku' => 'TOASTER-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "4-Slice Capacity",
+                    "Extra-Wide Slots",
+                    "6 Browning Settings",
+                    "Removable Crumb Tray",
+                ],
+            ],
+            [
+                'slug' => 'stand-mixer-elite-800w',
+                'name' => 'Stand Mixer Elite 800W',
+                'description' => 'Powerful stand mixer with 800W motor and 5.5L stainless steel bowl. Includes dough hook, whisk, and beater attachments. 6-speed control.',
+                'price' => 17741.55,
+                'main_image' => '/Stand Mixer Elite 800W.jpg',
+                'category_slug' => 'stand-mixers',
+                'stock' => 28,
+                'rating' => 4.6,
+                'reviews_count' => 142,
+                'sku' => 'MIXER-001',
+                'is_active' => true,
+                'is_featured' => true,
+                'specifications' => [
+                    "800W Motor",
+                    "5.5L Stainless Bowl",
+                    "6 Speed Settings",
+                    "3 Attachments Included",
+                ],
+            ],
+        ];
+
+        foreach ($products as $productData) {
+            $category = $categories[$productData['category_slug']] ?? null;
+
+            if ($category) {
+                Product::updateOrCreate(
+                    ['slug' => $productData['slug']],
+                    [
+                        'category_id' => $category->id,
+                        'name' => $productData['name'],
+                        'slug' => $productData['slug'],
+                        'description' => $productData['description'],
+                        'price' => $productData['price'],
+                        'sale_price' => null,
+                        'stock' => $productData['stock'],
+                        'sku' => $productData['sku'],
+                        'main_image' => $productData['main_image'],
+                        'gallery_images' => json_encode([$productData['main_image']]),
+                        'is_featured' => $productData['is_featured'],
+                        'is_active' => $productData['is_active'],
+                        'rating' => $productData['rating'],
+                        'reviews_count' => $productData['reviews_count'],
+                        'specifications' => json_encode($productData['specifications']), // Add this line
+                    ]
+                );
+            }
+        }
+    }
+}
